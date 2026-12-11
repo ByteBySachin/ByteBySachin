@@ -76,6 +76,19 @@ I'm an Information Technology undergraduate at **Guru Ghasidas Vishwavidyalaya**
   <img width="70%" src="https://streak-stats.demolab.com?user=ByteBySachin&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 </div>
 
+
+## Contribution Activity
+
+<div align="center">
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=ByteBySachin&bg_color=0d1117&color=60a5fa&line=8b5cf6&point=ffffff&area=true&hide_border=true" alt="GitHub contribution activity graph" />
+</div>
+
+## GitHub Achievements
+
+<div align="center">
+  <img width="95%" src="https://github-profile-trophy.vercel.app/?username=ByteBySachin&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub profile trophies" />
+</div>
+
 ---
 
 <div align="center">
