@@ -1,5 +1,11 @@
 # Sachin Verma
 
+<div align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Arial&weight=500&size=20&pause=1600&color=2563EB&center=true&vCenter=true&width=520&lines=Frontend+Developer;MERN+Stack+Developer;Building+Web+Applications;Learning+DevOps+%26+Generative+AI" alt="Animated role introduction" />
+  </a>
+</div>
+
 **Frontend Developer · MERN Stack Developer · IT Undergraduate**
 
 I’m an Information Technology undergraduate at **Guru Ghasidas Vishwavidyalaya** focused on building accessible, responsive, and reliable web applications. I enjoy turning ideas into practical products and continuously improving my engineering fundamentals.
