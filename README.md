@@ -1,93 +1,89 @@
-# Hey, I'm Sachin Verma! 👋
+<!-- Header -->
+<div align="center">
 
-### 💻 Frontend Developer | MERN Stack Developer | Aspiring Software Engineer
+# Hey, I'm Sachin Verma 👋
+
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Frontend+%26+MERN+Stack+Developer;Building+useful+web+products;Learning+DevOps+%26+Exploring+Generative+AI" alt="Typing introduction" />
+</a>
+
+<p>
+  <a href="https://www.linkedin.com/in/sachinverma2028/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://sachinverma.co.in"><img src="https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://github.com/ByteBySachin"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+</p>
+
+<img src="https://komarev.com/ghpvc/?username=ByteBySachin&style=flat-square&color=38BDF8&label=PROFILE+VIEWS" alt="Profile views" />
+
+</div>
+
+---
+
+## 👨‍💻 About Me
 
 I'm an Information Technology undergraduate at **Guru Ghasidas Vishwavidyalaya**, passionate about building modern, scalable, and user-friendly web applications.
 
-I enjoy turning ideas into real-world products, exploring emerging technologies, and continuously improving my development skills.
-
----
-
-### 🚀 What I'm Up To
-
-- 🔭 Building **ProofPay** – a business management platform.
-- 🌱 Currently learning **DevOps** and exploring modern development workflows.
+- 🔭 Building **ProofPay**, a business management platform.
+- 🌱 Learning **DevOps** and modern software delivery workflows.
 - 🤖 Exploring **AI/ML, Generative AI, LLMs, and AI-powered applications**.
-- 💻 Strengthening my Full-Stack Development and Data Structures & Algorithms skills.
-- 🎯 Working towards becoming a skilled Software Engineer.
-- 🤝 Open to interesting projects, collaborations, and learning opportunities.
+- 💻 Practising **Data Structures & Algorithms** and strengthening my full-stack skills.
+- 🤝 Open to meaningful collaborations, interesting projects, and learning opportunities.
+
+## 🧰 Tech Stack
+
+### Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=javascript,java,python" alt="JavaScript, Java, Python" />
+</p>
+
+### Frontend
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind" alt="React, Next.js, HTML, CSS, Tailwind CSS" />
+</p>
+
+### Backend & Databases
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql" alt="Node.js, Express, MongoDB, MySQL" />
+</p>
+
+### Tools & Currently Exploring
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,vite,docker,linux" alt="Git, GitHub, VS Code, Vite, Docker, Linux" />
+</p>
+
+**Also exploring:** CI/CD, cloud technologies, AI/ML, and Generative AI.  
+**AI tools I use:** ChatGPT, Claude, Grok, Google Gemini, and Antigravity.
+
+## 🚀 Featured Projects
+
+| Project | What it does |
+|---|---|
+| [**ProofPay**](https://github.com/ByteBySachin/ProofPay) | A business management platform focused on invoices, payments, and customer records. |
+| [**EventFusion**](https://github.com/ByteBySachin/EventFusion) | A MERN-based event booking and management platform. |
+| [**Portfolio**](https://github.com/ByteBySachin/Portfolio) | My personal portfolio showcasing my work and development journey. |
+| [**Paste-App**](https://github.com/ByteBySachin/Paste-App) | A React app to create, edit, search, and manage text snippets. |
+
+## 📈 GitHub at a Glance
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ByteBySachin&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Sachin's GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ByteBySachin&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+  <br />
+  <img src="https://streak-stats.demolab.com?user=ByteBySachin&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+</div>
+
+## 🤝 Let's Connect
+
+- 🌐 Portfolio: [sachinverma.co.in](https://sachinverma.co.in)
+- 💼 LinkedIn: [Sachin Verma](https://www.linkedin.com/in/sachinverma2028/)
+- 🐙 GitHub: [@ByteBySachin](https://github.com/ByteBySachin)
 
 ---
 
-### 🛠️ Tech Stack & Tools
+<div align="center">
 
-**💬 Programming Languages**
+### 💡 Build. Learn. Experiment. Improve. Repeat.
 
-JavaScript • Java • Python
+*Thanks for stopping by! Have a great day.* ✨
 
-**🎨 Frontend Development**
-
-React.js • Next.js • HTML5 • CSS3 • Tailwind CSS
-
-**⚙️ Backend Development**
-
-Node.js • Express.js • REST APIs
-
-**🗄️ Databases**
-
-MongoDB • SQL
-
-**🤖 AI Tools & Platforms**
-
-Claude • Grok • Google Gemini • ChatGPT • Antigravity
-
-**🔧 Developer Tools**
-
-Git • GitHub • VS Code • Vite
-
-**☁️ Currently Exploring**
-
-DevOps • Docker • CI/CD • Cloud Technologies • AI/ML • Generative AI
-
----
-
-### 🌟 Featured Projects
-
-**1. [ProofPay](https://github.com/ByteBySachin/ProofPay)**
-
-A business management platform focused on invoices, payments, and customer records.
-
-**2. [EventFusion](https://github.com/ByteBySachin/EventFusion)**
-
-A MERN-based event booking and management platform with authentication and booking workflows.
-
-**3. [Portfolio](https://github.com/ByteBySachin/Portfolio)**
-
-My personal developer portfolio showcasing my skills, projects, and development journey.
-
-**4. [Paste-App](https://github.com/ByteBySachin/Paste-App)**
-
-A React application to create, edit, search, and manage text snippets.
-
----
-
-### 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ByteBySachin&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ByteBySachin&layout=compact&theme=tokyonight&hide_border=true)
-
----
-### 🤝 Connect With Me
-
-- 🌐 **Portfolio:** [sachinverma.co.in](https://sachinverma.co.in)
-- 💼 **LinkedIn:** [Sachin Verma](https://www.linkedin.com/in/sachinverma2028/)
-- 🐙 **GitHub:** [@ByteBySachin](https://github.com/ByteBySachin)
-- 📧 **Email:** (shalltomar2004@example.com)
----
-
-### 💡 My Developer Mindset
-
-*Build. Learn. Experiment. Improve. Repeat.*
-
-⭐ Thanks for visiting my profile!
+</div>
