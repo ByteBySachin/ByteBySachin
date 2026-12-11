@@ -52,18 +52,12 @@ I'm an Information Technology undergraduate at **Guru Ghasidas Vishwavidyalaya**
 
 <div align="center">
 
-<a href="https://github.com/ByteBySachin/ProofPay">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=ByteBySachin&repo=ProofPay&theme=tokyonight&hide_border=true" alt="ProofPay repository card" />
-</a>
-<a href="https://github.com/ByteBySachin/EventFusion">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=ByteBySachin&repo=EventFusion&theme=tokyonight&hide_border=true" alt="EventFusion repository card" />
-</a>
-<a href="https://github.com/ByteBySachin/Portfolio">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=ByteBySachin&repo=Portfolio&theme=tokyonight&hide_border=true" alt="Portfolio repository card" />
-</a>
-<a href="https://github.com/ByteBySachin/Paste-App">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=ByteBySachin&repo=Paste-App&theme=tokyonight&hide_border=true" alt="Paste-App repository card" />
-</a>
+| Project | Description | Repository |
+|:--|:--|:--:|
+| **ProofPay** | Business management platform for invoices, payments, and customer records. | [View project](https://github.com/ByteBySachin/ProofPay) |
+| **EventFusion** | MERN-based event booking and management platform. | [View project](https://github.com/ByteBySachin/EventFusion) |
+| **Portfolio** | Personal portfolio showcasing projects and development work. | [View project](https://github.com/ByteBySachin/Portfolio) |
+| **Paste-App** | React app to create, edit, search, and manage text snippets. | [View project](https://github.com/ByteBySachin/Paste-App) |
 
 </div>
 
@@ -71,12 +65,15 @@ I'm an Information Technology undergraduate at **Guru Ghasidas Vishwavidyalaya**
 
 <div align="center">
 
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=ByteBySachin&show_icons=true&hide_border=true&theme=tokyonight&bg_color=0B1020&title_color=93C5FD&icon_color=A78BFA&text_color=CBD5E1&rank_icon=github" alt="GitHub overview statistics" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ByteBySachin&layout=compact&hide_border=true&theme=tokyonight&bg_color=0B1020&title_color=93C5FD&text_color=CBD5E1" alt="Most used languages" />
-
-  <br />
-
-  <img width="65%" src="https://streak-stats.demolab.com?user=ByteBySachin&hide_border=true&background=0B1020&ring=8B5CF6&fire=60A5FA&currStreakLabel=93C5FD&sideLabels=CBD5E1&dates=94A3B8&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak" />
+<a href="https://github.com/ByteBySachin?tab=repositories">
+  <img src="https://img.shields.io/badge/Repositories-Explore-1E3A8A?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories" />
+</a>
+<a href="https://github.com/ByteBySachin?tab=followers">
+  <img src="https://img.shields.io/badge/Followers-View-4C1D95?style=for-the-badge&logo=github&logoColor=white" alt="View followers" />
+</a>
+<a href="https://github.com/ByteBySachin?tab=stars">
+  <img src="https://img.shields.io/badge/Stars-Explore-312E81?style=for-the-badge&logo=github&logoColor=white" alt="Explore stars" />
+</a>
 
 </div>
 
@@ -84,7 +81,9 @@ I'm an Information Technology undergraduate at **Guru Ghasidas Vishwavidyalaya**
 
 <div align="center">
 
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ByteBySachin&bg_color=0B1020&color=CBD5E1&line=8B5CF6&point=60A5FA&area_color=1E3A8A&area=true&hide_border=true&custom_title=Contribution%20Activity&radius=8" alt="GitHub contribution activity graph" />
+[**View my GitHub contribution activity →**](https://github.com/ByteBySachin)
+
+<sub>GitHub's native contribution calendar is available directly on my profile.</sub>
 
 </div>
 
@@ -92,7 +91,9 @@ I'm an Information Technology undergraduate at **Guru Ghasidas Vishwavidyalaya**
 
 <div align="center">
 
-  <img width="100%" src="https://github-profile-trophy.vercel.app/?username=ByteBySachin&theme=onestar&no-frame=true&no-bg=true&margin-w=6&margin-h=6&row=1&column=4" alt="GitHub achievement trophies" />
+[**View GitHub achievements and profile activity →**](https://github.com/ByteBySachin?tab=achievements)
+
+<sub>Achievements are shown by GitHub itself, so they stay connected to the account.</sub>
 
 </div>
 
