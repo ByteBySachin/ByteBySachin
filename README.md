@@ -6,7 +6,7 @@
   </a>
 </div>
 
-**Frontend Developer · MERN Stack Developer · IT Undergraduate**
+**MERN Stack Developer · IT Undergraduate**
 
 I’m an Information Technology undergraduate at **Guru Ghasidas Vishwavidyalaya** focused on building accessible, responsive, and reliable web applications. I enjoy turning ideas into practical products and continuously improving my engineering fundamentals.
 
