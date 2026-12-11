@@ -71,12 +71,12 @@ I'm an Information Technology undergraduate at **Guru Ghasidas Vishwavidyalaya**
 
 <div align="center">
 
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=ByteBySachin&show_icons=true&hide_border=true&theme=tokyonight&bg_color=0B1020&title_color=93C5FD&icon_color=A78BFA&text_color=CBD5E1&rank_icon=github&include_all_commits=true" alt="GitHub overview statistics" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ByteBySachin&layout=compact&hide_border=true&theme=tokyonight&bg_color=0B1020&title_color=93C5FD&text_color=CBD5E1" alt="Most used languages" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=ByteBySachin&show_icons=true&hide_border=true&theme=tokyonight&bg_color=0B1020&title_color=93C5FD&icon_color=A78BFA&text_color=CBD5E1&rank_icon=github" alt="GitHub overview statistics" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ByteBySachin&layout=compact&hide_border=true&theme=tokyonight&bg_color=0B1020&title_color=93C5FD&text_color=CBD5E1" alt="Most used languages" />
 
   <br />
 
-  <img width="75%" src="https://streak-stats.demolab.com?user=ByteBySachin&hide_border=true&background=0B1020&ring=8B5CF6&fire=60A5FA&currStreakLabel=93C5FD&sideLabels=CBD5E1&dates=94A3B8&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak" />
+  <img width="65%" src="https://streak-stats.demolab.com?user=ByteBySachin&hide_border=true&background=0B1020&ring=8B5CF6&fire=60A5FA&currStreakLabel=93C5FD&sideLabels=CBD5E1&dates=94A3B8&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak" />
 
 </div>
 
@@ -84,9 +84,7 @@ I'm an Information Technology undergraduate at **Guru Ghasidas Vishwavidyalaya**
 
 <div align="center">
 
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ByteBySachin&bg_color=0B1020&color=CBD5E1&line=8B5CF6&point=60A5FA&area_color=1E3A8A&area=true&hide_border=true&custom_title=Contribution%20Activity&radius=10" alt="GitHub contribution activity graph" />
-
-  <sub>Commit activity visualized over time · Updates as GitHub activity is recorded.</sub>
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ByteBySachin&bg_color=0B1020&color=CBD5E1&line=8B5CF6&point=60A5FA&area_color=1E3A8A&area=true&hide_border=true&custom_title=Contribution%20Activity&radius=8" alt="GitHub contribution activity graph" />
 
 </div>
 
@@ -94,7 +92,7 @@ I'm an Information Technology undergraduate at **Guru Ghasidas Vishwavidyalaya**
 
 <div align="center">
 
-  <img width="100%" src="https://github-profile-trophy.vercel.app/?username=ByteBySachin&theme=onestar&no-frame=true&no-bg=true&margin-w=10&margin-h=10&row=2&column=4" alt="GitHub achievement trophies" />
+  <img width="100%" src="https://github-profile-trophy.vercel.app/?username=ByteBySachin&theme=onestar&no-frame=true&no-bg=true&margin-w=6&margin-h=6&row=1&column=4" alt="GitHub achievement trophies" />
 
 </div>
 
